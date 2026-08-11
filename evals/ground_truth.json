@@ -1,0 +1,20 @@
+{
+  "profanity": {
+    "CALL_0001": {"agent_profanity": true,  "customer_profanity": false},
+    "CALL_0002": {"agent_profanity": false, "customer_profanity": true},
+    "CALL_0003": {"agent_profanity": true,  "customer_profanity": false},
+    "CALL_0004": {"agent_profanity": false, "customer_profanity": false},
+    "CALL_0005": {"agent_profanity": false, "customer_profanity": false},
+    "CALL_0006": {"agent_profanity": false, "customer_profanity": false},
+    "CALL_0007": {"agent_profanity": false, "customer_profanity": false}
+  },
+  "compliance": {
+    "CALL_0001": {"violation_present": false, "disclosure_line": 5, "verification_line": 4},
+    "CALL_0002": {"violation_present": false, "disclosure_line": 5, "verification_line": 4},
+    "CALL_0003": {"violation_present": false, "disclosure_line": 6, "verification_line": 5},
+    "CALL_0004": {"violation_present": true,  "disclosure_line": 3, "verification_line": null},
+    "CALL_0005": {"violation_present": true,  "disclosure_line": 3, "verification_line": null},
+    "CALL_0006": {"violation_present": false, "disclosure_line": 7, "verification_line": 6},
+    "CALL_0007": {"violation_present": true,  "disclosure_line": 5, "verification_line": null}
+  }
+}

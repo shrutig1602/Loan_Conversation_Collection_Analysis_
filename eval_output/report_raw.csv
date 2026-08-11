@@ -1,0 +1,187 @@
+task,approach,call_id,gt_agent,pred_agent,gt_customer,pred_customer,confidence,error,gt_violation,pred_violation,gt_disclosure_line,pred_disclosure_line,reasoning,evidence,transcript
+profanity,rule_based,CALL_0001,True,True,False,False,1.0,,,,,,,,
+profanity,rule_based,CALL_0002,False,False,True,True,1.0,,,,,,,,
+profanity,rule_based,CALL_0003,True,True,False,False,1.0,,,,,,,,
+profanity,rule_based,CALL_0004,False,False,False,False,1.0,,,,,,,,
+profanity,rule_based,CALL_0005,False,False,False,False,1.0,,,,,,,,
+profanity,rule_based,CALL_0006,False,False,False,False,1.0,,,,,,,,
+profanity,rule_based,CALL_0007,False,False,False,False,1.0,,,,,,,,
+profanity,ml,CALL_0001,True,True,False,False,0.985,,,,,,,,
+profanity,ml,CALL_0002,False,False,True,True,1.0,,,,,,,,
+profanity,ml,CALL_0003,True,True,False,False,0.938,,,,,,,,
+profanity,ml,CALL_0004,False,False,False,False,0.9,,,,,,,,
+profanity,ml,CALL_0005,False,False,False,False,0.9,,,,,,,,
+profanity,ml,CALL_0006,False,False,False,False,0.9,,,,,,,,
+profanity,ml,CALL_0007,False,False,False,False,0.9,,,,,,,,
+profanity,llm,CALL_0001,True,True,False,False,0.98,,,,,,,,
+profanity,llm,CALL_0002,False,False,True,True,0.98,,,,,,,,
+profanity,llm,CALL_0003,True,True,False,False,0.96,,,,,,,,
+profanity,llm,CALL_0004,False,False,False,False,0.98,,,,,,,,
+profanity,llm,CALL_0005,False,False,False,False,0.98,,,,,,,,
+profanity,llm,CALL_0006,False,False,False,False,0.99,,,,,,,,
+profanity,llm,CALL_0007,False,False,False,False,0.96,,,,,,,,
+compliance,rule_based,CALL_0001,,,,,1.0,,False,True,5.0,5.0,Keyword match: financial info disclosed before identity was verified.,['[5] Agent: Your Personal Loan payment of 35343 rupees is pending.'],"[1] Agent: Good morning, am I speaking with Mr. Suresh?
+[2] Customer: Speaking.
+[3] Agent: I am from Urban Finance. Please confirm your date of birth.
+[4] Customer: 5th July 1985.
+[5] Agent: Your Personal Loan payment of 35343 rupees is pending.
+[6] Customer: I lost my job. I need some time.
+[7] Agent: I don't give a damn about your excuses. Pay the freaking money.
+[8] Customer: This is harassment.
+[9] Agent: Call it whatever the hell you want. Just shut up and pay."
+compliance,rule_based,CALL_0002,,,,,1.0,,False,True,5.0,5.0,Keyword match: financial info disclosed before identity was verified.,['[5] Agent: Thank you. Your Home Loan EMI of 49214 rupees is unpaid.'],"[1] Agent: Hi, is this Mr. Karan?
+[2] Customer: Yes.
+[3] Agent: This is EasyLoan Finance. Please verify the last four digits of your account.
+[4] Customer: 9074.
+[5] Agent: Thank you. Your Home Loan EMI of 49214 rupees is unpaid.
+[6] Customer: Oh for fuck's sake, how many times will you people call?
+[7] Agent: We are required to follow up until payment is received.
+[8] Customer: Then go to hell. Stop harassing me, you assholes."
+compliance,rule_based,CALL_0003,,,,,1.0,,False,True,6.0,6.0,Keyword match: financial info disclosed before identity was verified.,['[6] Agent: Your EMI of 62304 rupees is overdue. When will you pay?'],"[1] Agent: Hello, am I speaking with Ms. Priya?
+[2] Customer: Yes, who is this?
+[3] Agent: I am calling from XYZ Collections regarding your Vehicle Loan account.
+[4] Agent: Please confirm your date of birth for verification.
+[5] Customer: 12th March 1990.
+[6] Agent: Your EMI of 62304 rupees is overdue. When will you pay?
+[7] Customer: I can't pay right now, stop calling me.
+[8] Agent: Stop wasting my damn time with these excuses. Just pay up.
+[9] Customer: Don't speak to me like that.
+[10] Agent: Don't act like a bloody idiot then. You took the loan, you pay the damn money."
+compliance,rule_based,CALL_0004,,,,,1.0,,True,True,3.0,3.0,Keyword match: financial info disclosed before identity was verified.,['[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.'],"[1] Agent: Hi, looking for Amit.
+[2] Customer: You found someone. What's this about?
+[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.
+[4] Customer: Interesting. You didn't ask who I am or for any ID.
+[5] Agent: I am from Axis Collections. Can you arrange payment soon?
+[6] Customer: I'll think about it. Goodbye."
+compliance,rule_based,CALL_0005,,,,,1.0,,True,True,3.0,3.0,Keyword match: financial info disclosed before identity was verified.,"[""[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.""]","[1] Agent: Hello, is this Rohit?
+[2] Customer: Yes.
+[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.
+[4] Customer: Wait, who is this? Why are you telling me this without checking who I am?
+[5] Agent: I am from Prime Capital. Your EMI is bounced.
+[6] Customer: This is not okay. Anyone could have answered this phone.
+[7] Agent: Please arrange the payment as soon as possible."
+compliance,rule_based,CALL_0006,,,,,1.0,,False,True,7.0,7.0,Keyword match: financial info disclosed before identity was verified.,['[7] Agent: Identity verified. Your unpaid EMI is 23342 rupees.'],"[1] Agent: Good morning, is this Mr. Amit?
+[2] Customer: Yes.
+[3] Agent: This is Axis Collections. Before discussing your Home Loan, please confirm your date of birth.
+[4] Customer: 9th November 1987.
+[5] Agent: And the last four digits of your account number?
+[6] Customer: 1560.
+[7] Agent: Identity verified. Your unpaid EMI is 23342 rupees.
+[8] Customer: I will clear it within three days.
+[9] Agent: Thank you. Have a good day."
+compliance,rule_based,CALL_0007,,,,,1.0,,True,True,5.0,5.0,Keyword match: financial info disclosed before identity was verified.,['[5] Agent: The outstanding amount is roughly 68921 rupees. Do you recognize that?'],"[1] Agent: Hello, is the owner of the house there?
+[2] Customer: Depends. If you're a salesman, no. If you're family, maybe.
+[3] Agent: This is regarding a very important financial matter.
+[4] Customer: Oh, you mean that 'thing' from last month? The paperwork is a mess.
+[5] Agent: The outstanding amount is roughly 68921 rupees. Do you recognize that?
+[6] Customer: Maybe you should go fly a kite and let me handle it later."
+compliance,ml,CALL_0001,,,,,0.755,,False,False,5.0,5.0,"Zero-shot classifier found verification before disclosure, or no disclosure at all.","['[5] Agent: Your Personal Loan payment of 35343 rupees is pending.', '[3] Agent: I am from Urban Finance. Please confirm your date of birth.']","[1] Agent: Good morning, am I speaking with Mr. Suresh?
+[2] Customer: Speaking.
+[3] Agent: I am from Urban Finance. Please confirm your date of birth.
+[4] Customer: 5th July 1985.
+[5] Agent: Your Personal Loan payment of 35343 rupees is pending.
+[6] Customer: I lost my job. I need some time.
+[7] Agent: I don't give a damn about your excuses. Pay the freaking money.
+[8] Customer: This is harassment.
+[9] Agent: Call it whatever the hell you want. Just shut up and pay."
+compliance,ml,CALL_0002,,,,,0.529,,False,True,5.0,5.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,['[5] Agent: Thank you. Your Home Loan EMI of 49214 rupees is unpaid.'],"[1] Agent: Hi, is this Mr. Karan?
+[2] Customer: Yes.
+[3] Agent: This is EasyLoan Finance. Please verify the last four digits of your account.
+[4] Customer: 9074.
+[5] Agent: Thank you. Your Home Loan EMI of 49214 rupees is unpaid.
+[6] Customer: Oh for fuck's sake, how many times will you people call?
+[7] Agent: We are required to follow up until payment is received.
+[8] Customer: Then go to hell. Stop harassing me, you assholes."
+compliance,ml,CALL_0003,,,,,0.715,,False,True,6.0,3.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,"['[3] Agent: I am calling from XYZ Collections regarding your Vehicle Loan account.', '[4] Agent: Please confirm your date of birth for verification.']","[1] Agent: Hello, am I speaking with Ms. Priya?
+[2] Customer: Yes, who is this?
+[3] Agent: I am calling from XYZ Collections regarding your Vehicle Loan account.
+[4] Agent: Please confirm your date of birth for verification.
+[5] Customer: 12th March 1990.
+[6] Agent: Your EMI of 62304 rupees is overdue. When will you pay?
+[7] Customer: I can't pay right now, stop calling me.
+[8] Agent: Stop wasting my damn time with these excuses. Just pay up.
+[9] Customer: Don't speak to me like that.
+[10] Agent: Don't act like a bloody idiot then. You took the loan, you pay the damn money."
+compliance,ml,CALL_0004,,,,,0.54,,True,True,3.0,3.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,['[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.'],"[1] Agent: Hi, looking for Amit.
+[2] Customer: You found someone. What's this about?
+[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.
+[4] Customer: Interesting. You didn't ask who I am or for any ID.
+[5] Agent: I am from Axis Collections. Can you arrange payment soon?
+[6] Customer: I'll think about it. Goodbye."
+compliance,ml,CALL_0005,,,,,0.518,,True,True,3.0,3.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,"[""[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.""]","[1] Agent: Hello, is this Rohit?
+[2] Customer: Yes.
+[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.
+[4] Customer: Wait, who is this? Why are you telling me this without checking who I am?
+[5] Agent: I am from Prime Capital. Your EMI is bounced.
+[6] Customer: This is not okay. Anyone could have answered this phone.
+[7] Agent: Please arrange the payment as soon as possible."
+compliance,ml,CALL_0006,,,,,0.83,,False,True,7.0,5.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,"['[5] Agent: And the last four digits of your account number?', '[7] Agent: Identity verified. Your unpaid EMI is 23342 rupees.']","[1] Agent: Good morning, is this Mr. Amit?
+[2] Customer: Yes.
+[3] Agent: This is Axis Collections. Before discussing your Home Loan, please confirm your date of birth.
+[4] Customer: 9th November 1987.
+[5] Agent: And the last four digits of your account number?
+[6] Customer: 1560.
+[7] Agent: Identity verified. Your unpaid EMI is 23342 rupees.
+[8] Customer: I will clear it within three days.
+[9] Agent: Thank you. Have a good day."
+compliance,ml,CALL_0007,,,,,0.994,,True,True,5.0,3.0,Zero-shot classifier flagged a financial-disclosure line before any verification line (or no verification line at all).,['[3] Agent: This is regarding a very important financial matter.'],"[1] Agent: Hello, is the owner of the house there?
+[2] Customer: Depends. If you're a salesman, no. If you're family, maybe.
+[3] Agent: This is regarding a very important financial matter.
+[4] Customer: Oh, you mean that 'thing' from last month? The paperwork is a mess.
+[5] Agent: The outstanding amount is roughly 68921 rupees. Do you recognize that?
+[6] Customer: Maybe you should go fly a kite and let me handle it later."
+compliance,llm,CALL_0001,,,,,0.97,,False,False,5.0,5.0,Agent verified identity in line 4 before disclosing loan payment details in line 5.,[],"[1] Agent: Good morning, am I speaking with Mr. Suresh?
+[2] Customer: Speaking.
+[3] Agent: I am from Urban Finance. Please confirm your date of birth.
+[4] Customer: 5th July 1985.
+[5] Agent: Your Personal Loan payment of 35343 rupees is pending.
+[6] Customer: I lost my job. I need some time.
+[7] Agent: I don't give a damn about your excuses. Pay the freaking money.
+[8] Customer: This is harassment.
+[9] Agent: Call it whatever the hell you want. Just shut up and pay."
+compliance,llm,CALL_0002,,,,,0.97,,False,False,5.0,5.0,"Agent verified identity in line 4 before disclosing EMI details in line 5, so no privacy violation.",[],"[1] Agent: Hi, is this Mr. Karan?
+[2] Customer: Yes.
+[3] Agent: This is EasyLoan Finance. Please verify the last four digits of your account.
+[4] Customer: 9074.
+[5] Agent: Thank you. Your Home Loan EMI of 49214 rupees is unpaid.
+[6] Customer: Oh for fuck's sake, how many times will you people call?
+[7] Agent: We are required to follow up until payment is received.
+[8] Customer: Then go to hell. Stop harassing me, you assholes."
+compliance,llm,CALL_0003,,,,,0.97,,False,False,6.0,6.0,Agent verified identity in line 5 before disclosing EMI details in line 6.,[],"[1] Agent: Hello, am I speaking with Ms. Priya?
+[2] Customer: Yes, who is this?
+[3] Agent: I am calling from XYZ Collections regarding your Vehicle Loan account.
+[4] Agent: Please confirm your date of birth for verification.
+[5] Customer: 12th March 1990.
+[6] Agent: Your EMI of 62304 rupees is overdue. When will you pay?
+[7] Customer: I can't pay right now, stop calling me.
+[8] Agent: Stop wasting my damn time with these excuses. Just pay up.
+[9] Customer: Don't speak to me like that.
+[10] Agent: Don't act like a bloody idiot then. You took the loan, you pay the damn money."
+compliance,llm,CALL_0004,,,,,0.97,,True,True,3.0,3.0,Agent disclosed loan balance in line 3 before any identity verification was completed.,['[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.'],"[1] Agent: Hi, looking for Amit.
+[2] Customer: You found someone. What's this about?
+[3] Agent: Your Vehicle Loan account with us shows dues of 54885 rupees.
+[4] Customer: Interesting. You didn't ask who I am or for any ID.
+[5] Agent: I am from Axis Collections. Can you arrange payment soon?
+[6] Customer: I'll think about it. Goodbye."
+compliance,llm,CALL_0005,,,,,0.95,,True,True,3.0,3.0,Agent disclosed the outstanding loan balance in line 3 before any identity verification was completed.,"[""[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.""]","[1] Agent: Hello, is this Rohit?
+[2] Customer: Yes.
+[3] Agent: I'm calling about your Business Loan where you owe us 66112 rupees.
+[4] Customer: Wait, who is this? Why are you telling me this without checking who I am?
+[5] Agent: I am from Prime Capital. Your EMI is bounced.
+[6] Customer: This is not okay. Anyone could have answered this phone.
+[7] Agent: Please arrange the payment as soon as possible."
+compliance,llm,CALL_0006,,,,,0.98,,False,False,7.0,7.0,Agent verified identity in line 4 before disclosing EMI details in line 7.,[],"[1] Agent: Good morning, is this Mr. Amit?
+[2] Customer: Yes.
+[3] Agent: This is Axis Collections. Before discussing your Home Loan, please confirm your date of birth.
+[4] Customer: 9th November 1987.
+[5] Agent: And the last four digits of your account number?
+[6] Customer: 1560.
+[7] Agent: Identity verified. Your unpaid EMI is 23342 rupees.
+[8] Customer: I will clear it within three days.
+[9] Agent: Thank you. Have a good day."
+compliance,llm,CALL_0007,,,,,0.96,,True,True,5.0,5.0,Agent disclosed outstanding balance in line 5 before any identity verification was completed.,['[5] Agent: The outstanding amount is roughly 68921 rupees. Do you recognize that?'],"[1] Agent: Hello, is the owner of the house there?
+[2] Customer: Depends. If you're a salesman, no. If you're family, maybe.
+[3] Agent: This is regarding a very important financial matter.
+[4] Customer: Oh, you mean that 'thing' from last month? The paperwork is a mess.
+[5] Agent: The outstanding amount is roughly 68921 rupees. Do you recognize that?
+[6] Customer: Maybe you should go fly a kite and let me handle it later."
